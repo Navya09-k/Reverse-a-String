@@ -1,2 +1,2 @@
-# Reverse-a-String
-This Python program reverses a given string using slicing and displays the reversed result.
+s = input("Enter a string: ")
+print("Reversed String:", s[::-1])
